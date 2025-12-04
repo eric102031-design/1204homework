@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\1204homework\\6.19\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A02EFB9-A0BA-44E4-8300-5FEF71B07336}|6.19\\6.19.vcxproj|C:\\Users\\User\\Desktop\\1204homework\\6.19\\6.19\\6.19.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2A02EFB9-A0BA-44E4-8300-5FEF71B07336}|6.19\\6.19.vcxproj|solutionrelative:6.19\\6.19.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "6.19.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\1204homework\\6.19\\6.19\\6.19.cpp",
+              "RelativeDocumentMoniker": "6.19\\6.19.cpp",
+              "ToolTip": "C:\\Users\\User\\Desktop\\1204homework\\6.19\\6.19\\6.19.cpp*",
+              "RelativeToolTip": "6.19\\6.19.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-04T06:50:40.622Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
